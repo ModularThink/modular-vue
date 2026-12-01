@@ -57,9 +57,7 @@
                             <AppButton
                                 class="btn btn-icon btn-primary"
                                 @click="
-                                    router.visit(
-                                        route('aclRole.edit', item.id)
-                                    )
+                                    router.visit(route('aclRole.edit', item.id))
                                 "
                             >
                                 <i class="ri-edit-line"></i>

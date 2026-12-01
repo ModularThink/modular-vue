@@ -23,9 +23,11 @@ trait FrontendPackages
             '@tailwindcss/vite' => '^4.0.0',
             '@vitejs/plugin-vue' => '^6.0.1',
 
+            '@eslint/js' => '^10.0.0',
             'eslint' => '^10.0.0',
             'eslint-config-prettier' => '^10.0.2',
             'eslint-plugin-vue' => '^10.8.0',
+            'globals' => '^17.0.0',
             'vue-eslint-parser' => '^10.3.0',
 
             'postcss' => '^8.4.35',

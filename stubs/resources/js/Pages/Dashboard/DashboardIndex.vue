@@ -52,7 +52,8 @@ const { can } = useAuthCan()
 
 const props = defineProps({
     count: {
-        type: Object
+        type: Object,
+        default: () => ({})
     }
 })
 </script>
