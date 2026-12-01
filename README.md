@@ -144,10 +144,6 @@ And the repository for the demo app at [https://github.com/daniel-cintra/modular
 
 You can find the Modular Site at [https://ismodular.com](https://ismodular.com).
 
-## Roadmap
-
-You can find the Modular Roadmap at [https://docs.ismodular.com/roadmap.html](https://docs.ismodular.com/roadmap.html).
-
 ## Contributing
 
 Please read and understand the [Contribution Guide](/CONTRIBUTING.md) before creating an issue or pull request.
