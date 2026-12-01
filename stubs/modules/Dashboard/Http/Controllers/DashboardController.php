@@ -4,6 +4,7 @@ namespace Modules\Dashboard\Http\Controllers;
 
 use App\Models\User;
 use Inertia\Inertia;
+use Inertia\Response;
 use Modules\Support\Http\Controllers\BackendController;
 use Spatie\Permission\Models\Permission;
 use Spatie\Permission\Models\Role;
@@ -13,7 +14,7 @@ class DashboardController extends BackendController
     /**
      * Display the dashboard view.
      *
-     * @return \Inertia\Response
+     * @return Response
      */
     public function index()
     {

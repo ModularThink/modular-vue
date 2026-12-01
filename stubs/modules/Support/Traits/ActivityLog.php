@@ -2,8 +2,8 @@
 
 namespace Modules\Support\Traits;
 
-use Spatie\Activitylog\Support\LogOptions;
 use Spatie\Activitylog\Models\Concerns\LogsActivity;
+use Spatie\Activitylog\Support\LogOptions;
 
 trait ActivityLog
 {

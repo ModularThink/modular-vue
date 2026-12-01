@@ -122,7 +122,7 @@ trait CoreModules
         // Laravel 13 uses short class name with `use` import, older versions use FQCN
         $searchString = Str::contains($content, "App\Providers\AppServiceProvider::class")
             ? "App\Providers\AppServiceProvider::class,"
-            : "AppServiceProvider::class,";
+            : 'AppServiceProvider::class,';
 
         // Use the Str helper to replace
         $modifiedContent = Str::replaceFirst($searchString, $searchString.$providersToAdd, $content);
